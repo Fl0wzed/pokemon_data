@@ -1,0 +1,12 @@
+services:
+  analyse:
+    build: .
+    command: python data_analyse.py
+    volumes:
+      - .:/app
+  ml:
+    build: .
+    command: python machine_learning.py
+    volumes:
+      - .:/app
+
